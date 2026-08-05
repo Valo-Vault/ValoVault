@@ -48,6 +48,7 @@
 ### Community & Ecosystem
 - **Global Chat Network:** Real-time community messaging for finding duo partners and discussing competitive meta.
 - **Vault & Riot Profiles:** Customizable profiles displaying unlocked badges, borders, themes, and official Riot rank statistics.
+- **Referral System:** Invite friends to unlock premium features and app perks.
 - **Vault Store & Rewards:** Earn Vault Coins through usage and minigames to unlock custom app themes and profile cosmetics.
 - **Discover Hub:** Unified directory for Agents, Maps, Weapon Bundles, Accessories, and official VALORANT Patch Notes.
 - **Multi-Account Support:** Seamlessly switch between multiple Riot account profiles.

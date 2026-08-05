@@ -13,7 +13,7 @@ Yes. The **Remote Loadout Manager** feature lets you equip owned weapon skins, s
 Yes. Valo Vault allows you to link and switch between multiple Riot accounts seamlessly.
 
 ### How do I earn Vault Coins?
-Vault Coins can be earned by using daily features, participating in minigames, completing activity milestones, or using referral codes. Coins can be used to unlock custom profile borders, badges, and app themes.
+Vault Coins can be earned by using daily features, participating in minigames, or completing activity milestones. Coins can be used to unlock custom profile borders, badges, and app themes.
 
 ### How do I report a bug or request a feature?
 You can submit feedback directly inside the app on the Feedback page, or open an issue on our [GitHub Issues](https://github.com/Valo-Vault/ValoVault/issues) page.
