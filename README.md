@@ -59,6 +59,9 @@
 - **Official Website:** [valovault.in](https://valovault.in)
 - **Google Play Listing:** [Valo Vault on Google Play](https://play.google.com/store/apps/details?id=com.valovault.app)
 - **Privacy Policy:** [valovault.in/privacy](https://valovault.in/privacy)
+- **Frequently Asked Questions:** [FAQ.md](FAQ.md)
+- **App Changelog:** [CHANGELOG.md](CHANGELOG.md)
+- **Community Discussions:** [GitHub Discussions](https://github.com/Valo-Vault/ValoVault/discussions)
 - **Support & Issues:** Submit feedback via the in-app Feedback hub or open an issue on this repository.
 
 ---
